@@ -1,0 +1,37 @@
+# Entorno y temporales
+.venv/
+work/
+.nextflow/
+.nextflow.log
+
+# Datos originales y matrices genotipicas
+data/raw/
+data/genotypes/
+data/phenotypes/plink/
+data/phenotypes/gemma/
+
+# Archivos binarios intermedios
+results/*.bed
+results/*.bim
+results/*.fam
+results/*.nosex
+results/*.log
+results/*.eigenvec
+results/*.eigenval
+results/yeast_971_covariables*
+
+# Resultados GEMMA: conservar solamente los 7 GWAS finales
+output/*
+!output/GWAS_*_LMM.assoc.txt
+
+# Archivos temporales
+*.nosex
+!output/GWAS_YPACETATE_PC1_PC10.assoc.txt
+
+# Archivos auxiliares regenerables
+data/phenotypes/YPACETATE.gemma.txt
+results/covariables_PC*.txt
+results/yeast_971_ld.prune.in
+results/yeast_971_ld.prune.out
+results/GWAS_YPACETATE*.assoc.linear
+data/phenotypes/phenoMatrix_35ConditionsNormalizedByYPD.tab
